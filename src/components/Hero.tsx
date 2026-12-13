@@ -7,12 +7,12 @@ const Hero = () => (
       <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="order-2 text-center lg:order-1 lg:text-left">
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-300/20 bg-emerald-300/[0.07] px-4 py-2 text-xs font-medium tracking-wide text-emerald-200 sm:text-sm">
           <span className="relative flex h-2 w-2"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300 opacity-60" /><span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" /></span>
-          Java Developer · RPA · Python · AHM
+          Software Engineer
         </div>
         <h1 className="text-5xl font-semibold tracking-tight text-white sm:text-6xl lg:text-7xl">Anggi Nouval<br /><span className="gradient-text">Tanjung</span></h1>
         <p className="mt-6 text-lg font-medium text-slate-300 sm:text-xl">Building useful software and automations.</p>
         <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base lg:mx-0">
-          Saya bekerja di Astra Honda Motor sebagai Java Developer, dengan fokus pada pengembangan aplikasi, automasi proses menggunakan RPA, dan solusi berbasis Python. Saya juga senang membangun aplikasi web yang cepat, mudah digunakan, dan dapat diandalkan.
+         Software Engineer | Building scalable web applications, backend systems, and automation workflows with Java , Next.js, .NET ,TypeScript, Python, and UiPath. Experienced with SQL/Time-series databases and Docker.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
