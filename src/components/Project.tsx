@@ -17,6 +17,14 @@ interface ScrollRevealProps {
 const Project: React.FC = () => {
   const projectData: ProjectData[] = [
       {
+      image: "https://i.imgur.com/GSUJ7xq.png[/img]",
+      title: "ASTRA HONDA MOTOR",
+      description:
+        " Pengembangan aplikasi Internal AHM ",
+      technologies: ["JAVA", ".NET","UIPATH","PYTHON","INFLUX DB","ORACLE DB"],
+      link: "#", // Ganti dengan link aslimu
+    },
+      {
       image: "https://i.imgur.com/l8LahrF.png",
       title: "ONE IDENTITY ",
       description:

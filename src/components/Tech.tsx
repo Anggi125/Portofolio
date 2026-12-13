@@ -1,20 +1,24 @@
 "use client";
 
-import { 
-  BiLogoDocker, 
-  BiLogoJavascript, 
-  BiLogoNodejs, 
-  BiLogoPostgresql, 
-  BiLogoTailwindCss, 
-  BiLogoTypescript 
+import {
+  BiLogoDocker,
+  BiLogoJavascript,
+  BiLogoNodejs,
+  BiLogoPostgresql,
+  BiLogoTailwindCss,
+  BiLogoTypescript,
 } from "react-icons/bi";
 
-import { 
-  SiNextdotjs, 
-  SiSpringboot, 
-  SiMysql, 
-  SiApachemaven, 
-  SiC 
+import {
+  SiNextdotjs,
+  SiSpringboot,
+  SiMysql,
+  SiApachemaven,
+  SiC,
+  SiOracle,
+  SiPython,
+  SiInfluxdb,
+  SiUipath,
 } from "react-icons/si";
 
 import { FaJava } from "react-icons/fa6";
@@ -26,7 +30,7 @@ import { motion } from "framer-motion";
 const Tech = () => {
   const variants = {
     hidden: { opacity: 0, y: 50 },
-    visible: { opacity: 1, y: 0 }
+    visible: { opacity: 1, y: 0 },
   };
 
   const techIcons = [
@@ -44,11 +48,18 @@ const Tech = () => {
     { Icon: AiFillHtml5, color: "text-orange-600" },
     { Icon: FaCss3Alt, color: "text-blue-600" },
     { Icon: SiC, color: "text-cyan-600" },
-    { Icon: FaJava, color: "text-red-600" } // Pengganti SiJava
+    { Icon: FaJava, color: "text-red-600" },
+    { Icon: SiOracle, color: "text-red-600" },
+    { Icon: SiPython, color: "text-sky-500" },
+    { Icon: SiInfluxdb, color: "text-blue-600" },
+    { Icon: SiUipath, color: "text-orange-500" },
   ];
 
   return (
-    <div className="flex min-h-[70vh] w-full flex-col items-center justify-center gap-16 md:gap-32" id="tech">
+    <div
+      className="flex min-h-[70vh] w-full flex-col items-center justify-center gap-16 md:gap-32"
+      id="tech"
+    >
       <motion.h1
         variants={variants}
         initial="hidden"
@@ -68,7 +79,9 @@ const Tech = () => {
             whileInView="visible"
             transition={{ duration: 0.5, delay: i * 0.05 }}
           >
-            <Icon className={`cursor-pointer text-[80px] ${color} transition-all duration-300 hover:translate-y-5 sm:text-[100px] md:text-[120px]`} />
+            <Icon
+              className={`cursor-pointer text-[80px] ${color} transition-all duration-300 hover:translate-y-5 sm:text-[100px] md:text-[120px]`}
+            />
           </motion.div>
         ))}
       </div>
